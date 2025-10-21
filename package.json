@@ -1,0 +1,17 @@
+{
+  "name": "ecommerce-app",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix apps/client\" \"npm run dev --prefix apps/server\"",
+    "start:server": "npm --prefix apps/server start",
+    "start:client": "npm --prefix apps/client start",
+    "lint": "echo \"Add lint steps later\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.0.0"
+  }
+}
